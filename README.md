@@ -11,16 +11,16 @@ Hello there. I'm a Software Development student at Seneca Polytechnic, with a fo
 
 ## I'm currently learning...
 
-- UI/UX Design with [Google UX Design Professional Certificate](coursera.org/professional-certicates/google-ux-design) 
-- React Basics with [Meta React Basics](coursera.org/learn/react-basics)
+- UI/UX Design with [Google UX Design Professional Certificate](https://www.coursera.org/professional-certificates/google-ux-design) 
+- React Basics with [Meta React Basics](https://coursera.org/learn/react-basics)
 - Cloud Computing fundamentals
 - User Experience Research Methodologies
 
 ## Contact Me
 
-LinkedIn: [Rianna Bellamy](linkedin.com/in/rianna-bellamy-a33435302/) \
-Linktree: [riannbell](linktr.ee/riannbell) \
-Email: [Email](rianna.bellamy@hotmail.com)
+LinkedIn: [Rianna Bellamy](https://linkedin.com/in/rianna-bellamy-a33435302/) \
+Linktree: [riannbell](https://linktr.ee/riannbell) \
+Email: [Rianna Bellamy](mailto:rianna.bellamy@hotmail.com)
 
 
 
